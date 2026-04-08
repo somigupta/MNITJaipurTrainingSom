@@ -1,0 +1,5 @@
+{
+  "name": "ParkiCheck",
+  "description": "A Parkinson's disease screening and monitoring tool featuring a digital spiral test and symptom assessment.",
+  "requestFramePermissions": []
+}
